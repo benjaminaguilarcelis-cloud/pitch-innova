@@ -1,0 +1,11 @@
+{
+  "brand": "Lab Virtual",
+  "tagline": "Laboratorios científicos accesibles para colegios sin infraestructura física",
+  "kpis": [
+    { "label": "Costo laboratorio básico", "value": 8500000, "prefix": "$", "suffix": " CLP" },
+    { "label": "Kit anual de experimentos", "value": 2500000, "prefix": "$", "suffix": " CLP" },
+    { "label": "Colegios contexto inicial", "value": 3000, "prefix": "", "suffix": "+" },
+    { "label": "Alumnos contexto inicial", "value": 270000, "prefix": "", "suffix": "+" }
+  ],
+  "roadmap": ["Testear MVP con profesores", "Testear con estudiantes", "Medir aprendizaje antes/después", "Crear dashboard docente", "Agregar más experimentos", "Pilotear con un colegio"]
+}

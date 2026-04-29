@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lab Virtual · Pitch Deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/shared/css/base.css" />
+  <link rel="stylesheet" href="/brands/lab-virtual/css/theme.css" />
+</head>
+<body>
+  <div class="progress"></div>
+  <nav class="nav">
+    <div class="logo"><span class="logo__mark">⚗️</span> Lab Virtual</div>
+    <div class="nav__pill">Pitch 2 · MVP funcional · 5 minutos</div>
+  </nav>
+
+  <section class="section hero" data-pin>
+    <div class="wrap hero__grid">
+      <div>
+        <div class="eyebrow">EdTech · Ciencias escolares</div>
+        <h1 class="h1">Lab<br>Virtual</h1>
+        <p class="lead">Laboratorios científicos accesibles para colegios que no pueden invertir en infraestructura física.</p>
+      </div>
+      <div class="laptop">
+        <div class="laptop__screen"><img src="/brands/lab-virtual/assets/mvp.png" alt="MVP Lab Virtual"></div>
+        <div class="laptop__base"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow" data-reveal>Problema</div>
+      <h2 class="h2" data-reveal>Aprender ciencias sin experimentar crea una brecha.</h2>
+      <div class="cards">
+        <article class="card mini-card"><div class="icon">🏫</div><h3>Infraestructura</h3><p>Muchos colegios no cuentan con espacios equipados para laboratorios de ciencias.</p></article>
+        <article class="card mini-card"><div class="icon">💸</div><h3>Costo</h3><p>Construir, equipar y mantener un laboratorio físico exige inversión alta y recurrente.</p></article>
+        <article class="card mini-card"><div class="icon">🧪</div><h3>Materiales y riesgo</h3><p>Experimentos reales requieren insumos, reposición, supervisión y protocolos de seguridad.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="chartSection">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow" data-reveal>Evidencia inicial</div>
+        <h2 class="h2" data-reveal>El dolor combina costo, acceso y ejecución docente.</h2>
+        <p class="lead muted" data-reveal>En la etapa anterior se identificó dificultad para realizar experimentos en colegios de bajos recursos. Además, el costo de alternativas físicas vuelve difícil escalar experiencias prácticas.</p>
+      </div>
+      <div class="card chart-wrap" data-reveal><canvas id="costChart"></canvas></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow" data-reveal>Números del contexto</div>
+      <h2 class="h2" data-reveal>Una oportunidad educativa con escala.</h2>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi__num" data-count="8500000" data-prefix="$" data-suffix=" CLP">0</div><div class="kpi__label">Laboratorio básico estimado</div></div>
+        <div class="kpi"><div class="kpi__num" data-count="2500000" data-prefix="$" data-suffix=" CLP">0</div><div class="kpi__label">Kit anual estimado</div></div>
+        <div class="kpi"><div class="kpi__num" data-count="3000" data-suffix="+">0</div><div class="kpi__label">Colegios contexto inicial</div></div>
+        <div class="kpi"><div class="kpi__num" data-count="270000" data-suffix="+">0</div><div class="kpi__label">Alumnos contexto inicial</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="flow">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow" data-reveal>Cliente y usuario</div>
+        <h2 class="h2" data-reveal>El colegio compra. El profesor guía. El estudiante experimenta.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>1</b><p><strong>Director o coordinador</strong><br><span class="muted">Contrata la suscripción anual para el colegio.</span></p></div>
+        <div class="step"><b>2</b><p><strong>Profesor de ciencias</strong><br><span class="muted">Asigna experimentos alineados al currículum.</span></p></div>
+        <div class="step"><b>3</b><p><strong>Estudiante</strong><br><span class="muted">Realiza el laboratorio desde el PC del colegio.</span></p></div>
+        <div class="step"><b>4</b><p><strong>Próxima versión</strong><br><span class="muted">Dashboard con avance y resultados para el profesor.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" data-pin>
+    <div class="wrap split">
+      <div class="laptop" data-reveal><div class="laptop__screen"><img src="/brands/lab-virtual/assets/mvp.png" alt="Experimento de pH"></div><div class="laptop__base"></div></div>
+      <div>
+        <div class="eyebrow" data-reveal>Solución</div>
+        <h2 class="h2" data-reveal>Un laboratorio virtual guiado, interactivo y repetible.</h2>
+        <p class="lead muted" data-reveal>El MVP actual permite preparar vasos, agregar soluciones, usar indicadores, observar cambios y responder preguntas finales para evaluar comprensión.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow" data-reveal>MVP</div>
+      <h2 class="h2" data-reveal>Ya no estamos solo en idea: construimos para aprender rápido.</h2>
+      <div class="cards">
+        <article class="card mini-card"><span class="tag">Funcional</span><h3>Desarrollado en Lovable</h3><p>La app ya permite navegar un flujo completo de experimento.</p></article>
+        <article class="card mini-card"><span class="tag">Curricular</span><h3>pH: ácido o base</h3><p>Experimento pensado para 7°/8° básico y objetivos de ciencias.</p></article>
+        <article class="card mini-card"><span class="tag">Medible</span><h3>Evaluación final</h3><p>Incluye dos preguntas para observar comprensión del estudiante.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow" data-reveal>Diferenciación</div>
+      <h2 class="h2" data-reveal>Diseñado para la realidad escolar chilena.</h2>
+      <div class="compare">
+        <article class="card"><h3>Laboratorio físico</h3><p class="muted">Alto CAPEX, mantención, materiales, espacio y riesgos.</p><p><strong>Lab Virtual:</strong> acceso inmediato y repetible sin infraestructura especializada.</p></article>
+        <article class="card"><h3>Alternativas con sensores</h3><p class="muted">Pueden depender de smartphones, materiales externos o conectividad constante.</p><p><strong>Lab Virtual:</strong> experiencia 100% digital desde PCs del colegio.</p></article>
+        <article class="card"><h3>Nuestra apuesta</h3><p class="muted">Baja conectividad, currículum chileno y control docente.</p><p><strong>Foco:</strong> colegios que necesitan ciencia práctica sin montar un laboratorio.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow" data-reveal>Modelo de negocio</div>
+        <h2 class="h2" data-reveal>B2B SaaS para colegios.</h2>
+        <p class="lead muted" data-reveal>La hipótesis comercial es una suscripción anual comprada por el colegio, con precio por institución o por alumno. El siguiente paso es validar disposición de pago con directores y coordinadores.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3>Hipótesis a validar</h3>
+        <div class="steps">
+          <div class="step"><b>✓</b><p>El colegio prefiere suscripción a inversión física alta.</p></div>
+          <div class="step"><b>✓</b><p>El profesor percibe valor pedagógico en el MVP.</p></div>
+          <div class="step"><b>✓</b><p>El estudiante mejora comprensión después de usarlo.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow" data-reveal>Viaje de validación</div>
+      <h2 class="h2" data-reveal>De entrevistas a MVP testeable.</h2>
+      <div class="timeline">
+        <div class="timeline__item"><span>01</span>Entrevistas y dolores iniciales</div>
+        <div class="timeline__item"><span>02</span>Selección del problema</div>
+        <div class="timeline__item"><span>03</span>Diseño de solución</div>
+        <div class="timeline__item"><span>04</span>MVP en Lovable</div>
+        <div class="timeline__item"><span>05</span>Testeo con docentes</div>
+        <div class="timeline__item"><span>06</span>Piloto escolar</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow" data-reveal>Roadmap</div>
+        <h2 class="h2" data-reveal>Lo siguiente es validar aprendizaje y compra.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>1</b><p>Testear el MVP con profesores de ciencias.</p></div>
+        <div class="step"><b>2</b><p>Probarlo con estudiantes de 7°/8° básico.</p></div>
+        <div class="step"><b>3</b><p>Medir comprensión antes y después.</p></div>
+        <div class="step"><b>4</b><p>Construir dashboard docente.</p></div>
+        <div class="step"><b>5</b><p>Agregar más experimentos alineados al currículum.</p></div>
+        <div class="step"><b>6</b><p>Pilotear con un colegio.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section closing" data-pin>
+    <div class="wrap">
+      <div class="eyebrow" data-reveal>Cierre</div>
+      <p class="quote" data-reveal>Lab Virtual no busca reemplazar todos los laboratorios físicos: busca llevar ciencia práctica donde hoy no existe.</p>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="/shared/js/core.js"></script>
+  <script src="/brands/lab-virtual/js/main.js"></script>
+</body>
+</html>
